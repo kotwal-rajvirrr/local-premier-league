@@ -1,0 +1,38 @@
+Player_ID,Name,Region,Role,Base_Price_Lakhs,Rating
+JK01,Umran Malik,Jammu,Bowler,100,94
+JK02,Abdul Samad,Jammu,Batter,90,93
+IP01,Rasikh Salam,Kashmir,Bowler,80,91
+JK03,Auqib Nabi,Kashmir,Bowler,100,96
+JK04,Vivrant Sharma,Jammu,All-Rounder,60,86
+JK05,Yudhvir Singh Charak,Jammu,All-Rounder,65,87
+JK06,Brijesh Sharma,Jammu,Bowler,55,85
+JK07,Shubham Khajuria,Jammu,Batter,65,89
+JK08,Kanhaiya Wadhawan,Jammu,Wicketkeeper,55,87
+JK09,Abid Mushtaq,Jammu,All-Rounder,55,86
+JK10,Qamran Iqbal,Kashmir,Batter,50,85
+JK11,Paras Dogra,Himachal Pradesh,Batter,60,90
+JK12,Yawer Hassan,Kashmir,Batter,40,81
+JK13,Shubham Singh Pundir,Jammu,Batter,50,86
+JK14,Vanshaj Sharma,Jammu,Bowler,40,82
+JK15,Sahil Lotra,Jammu,All-Rounder,40,81
+JK16,Sunil Kumar (Pacer),Jammu,Bowler,50,85
+JK17,Lone Nasir Muzaffar,Kashmir,All-Rounder,40,81
+JK18,Umar Nazir Mir,Kashmir,Bowler,45,83
+JK19,Rohit Sharma,Jammu,Bowler,40,82
+JK20,Waseem Bashir Khanday,Kashmir,Bowler,35,80
+JK21,Kawalpreet Singh,Jammu,Batter,30,78
+JK22,Musaif Ajaz,Jammu,Batter,35,79
+JK23,Rydham Sharma,Jammu,Wicketkeeper,30,78
+JK24,Dikshant Kundal,Jammu,Wicketkeeper,25,75
+JK25,Vishal Kumar,Jammu,Bowler,25,76
+CP01,Shivansh Sharma,Jammu,Wicketkeeper,25,74
+CP02,Sarvashish Singh,Jammu,Bowler,20,73
+CP03,Atif Bin Mushtaq,Jammu,Bowler,30,77
+CP04,Henan Nazir Malik,Jammu,Batter,30,78
+CP05,Abhinav Puri,Jammu,Batter,30,77
+CP06,Mujtaba Yousuf,Kashmir,Bowler,35,80
+CP07,Basit Bashir,Kashmir,Bowler,25,75
+CP08,Irfan Ul Haq,Kashmir,All-Rounder,25,76
+CP09,Praful Dhar,Jammu,Bowler,20,74
+CP10,Sunil Kumar (Spinner),Jammu,Bowler,20,73
+IP02,Manit Jasrotia,Jammu,Bowler,25,76

@@ -1,8 +1,4 @@
 """Local Premier League | CBSE Class XII Informatics Practices (065).
-
-Keep app.py, players.csv and requirements.txt together. Use Python 3.11+.
-Install once with python -m pip install -r requirements.txt
-Start the website with streamlit run app.py
 """
 
 import os
